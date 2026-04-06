@@ -1,0 +1,7 @@
+vista\FormCliente.class
+util\HibernateUtil.class
+controlador\Menu.class
+com\mycompany\proyectofuneraria\ProyectoFuneraria.class
+modelo\Cliente.class
+com\mycompany\proyectofuneraria\Main.class
+dao\ClienteDAO.class

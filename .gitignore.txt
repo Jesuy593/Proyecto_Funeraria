@@ -1,0 +1,11 @@
+target/
+nbproject/private/
+build/
+dist/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
